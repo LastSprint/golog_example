@@ -5,5 +5,5 @@ import (
 )
 
 func init() {
-	_frameFileRootPath = os.Getenv("TRACED_ERR_FRA_FILE_ROOT")
+	_frameFileRootPath = os.Getenv("TRACED_ERR_FRAME_FILE_ROOT")
 }

@@ -40,7 +40,7 @@ func (e *TracedError) GetTraceID() string {
 func (e *TracedError) GetFStackTrace() string {
 	traceStr := ""
 	for _, fr := range e.stackFrames {
-		traceStr += "\t"+fr.String() + "\n"
+		traceStr += "\t" + fr.String() + "\n"
 	}
 	return fmt.Sprintf("%s\n%+v", e.traceID, traceStr)
 }
@@ -50,7 +50,6 @@ func callers() []frame {
 	n := runtime.Callers(tracedErrorCallersSkip, callers)
 
 	if n == 0 {
-		fmt.Println("n is 0")
 		return nil
 	}
 
